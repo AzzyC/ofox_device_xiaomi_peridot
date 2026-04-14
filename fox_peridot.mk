@@ -108,3 +108,6 @@ OF_BLOCK_OPERATIONS_AFTER_ROM_FLASH := 1
 
 # Override default vibration durations with three comma-delimited values for: button, keyboard, and action
 OF_VIBRATION_DEFAULTS := 3,3,500
+
+# Set to 1 to include WLAN features
+OF_ENABLE_WLAN := 1
